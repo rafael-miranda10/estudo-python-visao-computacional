@@ -1,7 +1,7 @@
 import cv2
 import matplotlib.pyplot as plt
 
-img = cv2.imread("imagens/entrada/01.jpg")
+img = cv2.imread("imagens/entrada/lena_top.jpg")
 
 #-- Metodo 1: Janela nativa do opencv ---
 cv2.imshow("Imagem", img)

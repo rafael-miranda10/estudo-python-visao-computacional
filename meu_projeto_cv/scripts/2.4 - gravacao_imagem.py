@@ -1,7 +1,7 @@
 import cv2
 
 # --- Leitura básica ---
-caminho_imagem = "imagens/entrada/01.jpg"
+caminho_imagem = "imagens/entrada/lena_top.jpg"
 img = cv2.imread(caminho_imagem)
 
 

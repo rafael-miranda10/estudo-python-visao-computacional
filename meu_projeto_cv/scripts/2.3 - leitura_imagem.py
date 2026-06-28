@@ -2,7 +2,7 @@ import cv2
 import numpy as np
 
 # --- Leitura básica ---
-caminho_imagem = "imagens/entrada/01.jpg"
+caminho_imagem = "imagens/entrada/lena_top.jpg"
 img = cv2.imread(caminho_imagem)
 
 # verificando se a imagem foi carregada corretamente
